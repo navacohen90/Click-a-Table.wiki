@@ -13,12 +13,14 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-1.	Chose a restaurant. (nice to have)
+1.	Chose a restaurant. #(nice to have)
 2.	Order a table. (mandatory)
-3.	order a dose from the menu  (mandatory) – enable options
+3.	order a dose from the menu  (mandatory) – enable options:
+
    a.	First courses
    b.	Middle / Main courses
    c.	Kids courses
+
 4.	Order a dose from business menu
 5.	Order deserts (mandatory)
 6.	Order drinks (mandatory)
