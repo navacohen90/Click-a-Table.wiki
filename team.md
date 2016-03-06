@@ -1,11 +1,12 @@
 
-
-Name of the team members:
-Name 	Email 	Github username
-Zoya Shaulove 	shaulove.zoya@gmail.com 	zoya-sh
-Dudi Ventura 	dudiventura@gmail.com 	dudiventura
-Tzuria Levin Rinenberg 	tzuria@gmail.com 	tzuria
-Netanel BenDayan 	netanelbenda7@gmail.com 	netanelbn
+-- DHH <github-badge user="dhh" badge="octo"></github-badge>
+-- ![dhh][http://githubbadge.appspot.com/dhh]
++- [torvalds](https://github.com/torvalds) Linus Torvalds
++- [douglascrockford Douglas](https://github.com/douglascrockford) Crockford
++- [jeresig](https://github.com/jeresig) John Resig
++- [schacon](https://github.com/schacon) Scott Chacon
++- [jlord](https://github.com/jlord) Jessica Lord<sup>1</sup>
++netanelbn
 
 Diagram
 
