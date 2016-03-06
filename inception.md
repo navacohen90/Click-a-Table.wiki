@@ -12,7 +12,7 @@ Within agile development, Scrum teams are supported by two specific roles:
 **The first is a ScrumMaster**, who can be thought of as a coach for the team, helping team members use the Scrum process to perform at the highest level.
 We will chose the most expert in the technology that we will use.
 
-**The product owner (PO) **is the other role, and in Scrum software development, represents the business, customers or users, and guides the team toward building the right product.
+**The product owner (PO) ** is the other role, and in Scrum software development, represents the business, customers or users, and guides the team toward building the right product.
 We will choose the student who is the most frequently customer in resturants to represent the product owner.
 
 We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
