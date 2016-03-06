@@ -2,7 +2,7 @@
 
 ### Process
 
-![SCRUM](C:\Users\user\Pictures\scrum.png)
+![SCRUM Diagram](C:\Users\user\Pictures\scrum.png)
 
 Scrum is an agile way to manage a project, usually software development.
 The primary artifact in Scrum development is, of course, the product itself. The Scrum model expects the team to bring the product or system to a potentially shippable state at the end of each Scrum sprint.
@@ -32,8 +32,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 4.	Order a dose from business menu
 5.	Order deserts (mandatory)
 6.	Order drinks (mandatory)
-7.	 Call a waiter (mandatory)
-8.	checkin (mandatory)
+7.	Call a waiter (mandatory)
+8.	Checkin (mandatory)
 
 Note: because our planning can be complex, we won’t do the features that defined as nice to have.  If we'll have the time, we will do it at the end. 
 
@@ -52,16 +52,26 @@ Note: we need to reorganize the initial planning by scrum methodology
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | incorrect division <br/> between the developers | Medium | To perform an intelligent division.<br/>(will be the scrum master according <br/>to the scrum methodology) |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-
+| 2 | Security payment through the app | High | the payment will be made <br/>directly with the waiter |
+| 3 | Outdated information of a list of <br/> restaurants, menus and prices | Medium | Frequently updating the list of <br/> restaurants, menus and prices |
+| 4 | Dynamic and frequently changes in uses tables. | Medium | Get this data by resturant service |
+| 5 | Too much capacity – The project may be completed after the required time | Medium | Minimized the mandatory capacity. <br/> The features rated as <br/> mandatory / nice to have |
 ## Development
+
+Using css, html ,javascript for client side
+Using ASP.Net with MVC technology for server side
+Converting to ios / android.
 
 ### Tools
 
 ### Deployment
 
+We used Google App Engine because it's easy to create, easy to maintain, and easy to scale as our traffic and data storage needs change. With App Engine, there are no servers to maintain. We simply upload our application and it’s ready to go.
 ### Version Control
+
+The Git feature that really makes it stand apart from nearly every other SCM out there is its branching model.
+
+Git allows and encourages to have multiple local branches that can be entirely independent of each other. The creation, merging, and deletion of those lines of development takes seconds.
 
 ### Coding Convention
 
