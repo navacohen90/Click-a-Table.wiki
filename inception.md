@@ -31,7 +31,7 @@ _**We will choose the student who is the most frequently customer in resturants 
 7.	Call a waiter **(mandatory)**
 8.	Checkin **(mandatory)**
 
-Note: because our planning can be complex, we won’t do the features that defined as nice to have.  If we'll have the time, we will do it at the end. 
+_**Note: because our planning can be complex, we won’t do the features that defined as nice to have.  If we'll have the time, we will do it at the end. **_
 
 ### Initial Planning
 
@@ -45,8 +45,8 @@ Note: we need to reorganize the initial planning by scrum methodology
 
 ### Risk Management
 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
+|   | Risk | Severity |     Response     |
+|---|------|----------|------------------|
 | 1 | incorrect division <br/> between the developers | Medium | To perform an intelligent division.<br/>(will be the scrum master according <br/>to the scrum methodology) |
 | 2 | Security payment through the app | High | the payment will be made <br/>directly with the waiter |
 | 3 | Outdated information of a list of <br/> restaurants, menus and prices | Medium | Frequently updating the list of <br/> restaurants, menus and prices |
