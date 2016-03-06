@@ -72,6 +72,7 @@ Git allows and encourages to have multiple local branches that can be entirely i
 ### Coding Convention
 
 _**Naming Conventions**_
+
 We use the same naming convention for all code:
 * Variable and function names written as camelCase
 * Global variables written in UPPERCASE (We don't, but it's quite common)
