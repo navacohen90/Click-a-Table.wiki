@@ -76,9 +76,11 @@ We use the same naming convention for all code:
 * Variable and function names written as camelCase
 * Global variables written in UPPERCASE (We don't, but it's quite common)
 * Constants written in UPPERCASE
+
 **_Spaces Conventions_**
 * Always put spaces around operators ( = + - * / ), 
 * Don't use spaces in the end of a line
+
 _**Readability Convention**_
 * avoid lines longer than 80 characters.
 
