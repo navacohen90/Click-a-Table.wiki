@@ -1,36 +1,40 @@
 
--- DHH <github-badge user="dhh" badge="octo"></github-badge>
--- ![dhh][http://githubbadge.appspot.com/dhh]
-+- [torvalds](https://github.com/torvalds) Linus Torvalds
-+- [douglascrockford Douglas](https://github.com/douglascrockford) Crockford
-+- [jeresig](https://github.com/jeresig) John Resig
-+- [schacon](https://github.com/schacon) Scott Chacon
-+- [jlord](https://github.com/jlord) Jessica Lord<sup>1</sup>
-+netanelbn
+# ![Team](https://cloud.githubusercontent.com/assets/11423600/7278136/49a557c8-e91c-11e4-9050-ced0da185acf.jpg)
+_Team Members:_
 
-Diagram
+| Name | Email     | Github Username  | 
+|----------|-------------|---------------|
+| yafit Hamilton  | yafithamilton@gmail.com |[yafitha](https://github.com/yafitha)   |
+| sara Hoter  | sarah.hoter@gmail.com |[sarah-hoter](https://github.com/sarah-hoter)   |
+| Nava Choen  | navacohen90@gmail.com|[navacohen90](https://github.com/navacohen90)   |
+| Miri Yakobi  | nmiriyakobi@gmail.com|[miriyak](https://github.com/miriyak)   |
+| Chagit | nchagit1234@gmail.com |[Chagit](https://github.com/Chagit)   |
 
-Client: Elisheva Levin, the head nurse of woman department in "Hadassa Har Hazofim" hospital.
+_Foundation clients:_
 
-Team values:
+| Founder | Business |
+|----------|--------------|
+|   |  |
 
-    Cooperation between the team members.
 
-    Every opinion is considered.
+_About us:_
 
-    Standing in schedule.
+The group consists of five women. Ages between 25-28
+Two among us live in Bnei Brak, and three living in Jerusalem.
+The significant difference between us is work experience.
+One woman  devloping  websites in asp.net
+Two woman devloping  web set   server-side using  mvc ,c#.
+Fourth is developing in pure Java
+And last in C # UWP
+So it's a great team with extensive knowledge.
+With the knowledge and motivation we come to market new application for all of us to change the quality of service and enjoyment in the restaurant!!!
 
-    Making the product as simple to use as possible so the manger and the employees will figure how to use it quick.
 
-    Making the product useful so the employees will find it better than any other way to send constrains.
+_Work method:_
 
-Communication ways:
+ * Cellphones
+ * Github
+ * Email
+ * Group meetings
 
-    Gitter
-
-    Cellphones
-
-    Meetings
-
-    Skype
-
+              
