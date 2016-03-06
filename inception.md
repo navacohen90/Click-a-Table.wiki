@@ -2,7 +2,7 @@
 
 ### Process
 
-![SCRUM Diagram](C:\Users\user\Pictures\scrum.png)
+![SCRUM Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/architacture.jpg)
 
 Scrum is an agile way to manage a project, usually software development.
 The primary artifact in Scrum development is, of course, the product itself. The Scrum model expects the team to bring the product or system to a potentially shippable state at the end of each Scrum sprint.
@@ -77,7 +77,7 @@ Git allows and encourages to have multiple local branches that can be entirely i
 
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![Deployment Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/architacture.jpg)
 
 
 
