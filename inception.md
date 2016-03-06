@@ -51,12 +51,7 @@ Note: we need to reorganize the initial planning by scrum methodology
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | incorrect division
-between the developers
-| Medium | To perform an intelligent division. 
-(will be the scrum master according 
-to the scrum methodology)
- |
+| 1 | incorrect division <br/> between the developers | Medium | To perform an intelligent division.<br/>(will be the scrum master according <br/>to the scrum methodology) |
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 3 | New Team | Low | Diversity will help us overcome problems |
 
