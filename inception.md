@@ -10,25 +10,21 @@ The primary artifact in Scrum development is, of course, the product itself. The
 Within agile development, Scrum teams are supported by two specific roles:
 
 **The first is a ScrumMaster**, who can be thought of as a coach for the team, helping team members use the Scrum process to perform at the highest level.
-We will chose the most expert in the technology that we will use.
+
+_**We will chose the most expert in the technology that we will use.**_
 
 **The product owner (PO)** is the other role, and in Scrum software development, represents the business, customers or users, and guides the team toward building the right product.
-We will choose the student who is the most frequently customer in resturants to represent the product owner.
 
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+_**We will choose the student who is the most frequently customer in resturants to represent the product owner.**_
 
 ### Initial Feature List
 
 1.	Chose a restaurant. **(nice to have)**
 2.	Order a table. **(mandatory)**
 3.	order a dose from the menu  **(mandatory)** – enable options:
-
    a.	First courses
-
    b.	Middle / Main courses
-
    c.	Kids courses
-
 4.	Order a dose from business menu
 5.	Order deserts **(mandatory)**
 6.	Order drinks **(mandatory)**
@@ -77,6 +73,5 @@ Git allows and encourages to have multiple local branches that can be entirely i
 
 ### Initial Architecture
 
-![Deployment Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/architacture.jpg)
-
+![Architacture Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/architacture.jpg)
 
