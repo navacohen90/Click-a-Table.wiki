@@ -10,31 +10,26 @@ _Team Members:_
 | Miri Yakobi  | miriyakobi@gmail.com|[miriyak](https://github.com/miriyak)   |
 | Chagit | chagit1234@gmail.com |[Chagit](https://github.com/Chagit)   |
 
-## client:_
+## client:
 
 | Name| Email|
 |----------|--------------|
-| yafit  | [yafitha](https://github.com/yafitha)   |
+| yafit  | [Hamilton](https://github.com/yafitha)   |
 
 
-## _About us:_
+## _About us:
 
-The group consists of five women. Ages between 25-28.
-Two among us living in Bnei Brak, and three living in Jerusalem.
-The significant difference between us is the work experience.
-One of us devloping  websites in asp.net .
-Two others devloping  websites server-side using ASP.MVC.
-Fourth is developing in pure Java.
-And the last devloping  in C # UWP.
-So it's a great team with extensive knowledge.
-With the knowledge and motivation we come to market new application for all of us to change the quality of service and enjoyment in the restaurant!!!
+Our group consists of 5 women aged between 25 and 28 years, of which 2 live in Benai Berak and three in Jerusalem.
+There is a significant difference between us in work experience ...
+One is in process of developing websites in asp.net, two are engaged in the development of websites server# side using mvc and C# , a fourth in developing in pure Java and the last in C# UWP (Universal Windows Platform).
+In all a great team with diverse skills enabling us to market a new application aimed at improving the quality of service and enjoyment in any given Restaurent!!
 
 ## Contributor Code of Conduct:
 
 As contributors and maintainers of this project,
  we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
 
-## _Work method:_
+## _Work method:
 
  * Cellphones
  * Github
