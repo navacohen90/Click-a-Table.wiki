@@ -6,7 +6,7 @@ _Team Members:_
 |----------|-------------|---------------|
 | yafit Hamilton  | yafithamilton@gmail.com |[yafitha](https://github.com/yafitha)   |
 | sara Hoter  | sarah.hoter@gmail.com |[sarah-hoter](https://github.com/sarah-hoter)   |
-| Nava Choen  | navacohen90@gmail.com|[navacohen90](https://github.com/navacohen90)   |
+| Nava Cohen  | navacohen90@gmail.com|[navacohen90](https://github.com/navacohen90)   |
 | Miri Yakobi  | miriyakobi@gmail.com|[miriyak](https://github.com/miriyak)   |
 | Chagit | chagit1234@gmail.com |[Chagit](https://github.com/Chagit)   |
 
