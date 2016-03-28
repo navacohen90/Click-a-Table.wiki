@@ -34,7 +34,7 @@ This document contain 4 diagrams:
 ### Deployment Diagrams
 This diagram describe the hardware with software components in the system and the interface between them.
 
-### CRC Cards & Class Diagrams
+### [[CRC Cards & Class Diagrams|./Diagrams]]
 This department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
 
 ### Behaviour : Sequence and/or State Diagrams
