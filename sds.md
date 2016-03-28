@@ -31,16 +31,16 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 ## UML Modeling
 This document contain 4 diagrams:
 
-### [[Deployment Diagrams]|https://github.com/navacohen90/Click-a-Table/wiki/deploymentDiagram]]
+### [[Deployment Diagrams]|https://github.com/navacohen90/Click-a-Table/wiki/deployment diagram]]
 This diagram describe the hardware with software components in the system and the interface between them.
 
-### [[CRC Cards & Class Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/classAndCRCDiagram]]
+### [[CRC Cards & Class Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/crc and class diagrams]]
 This department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
 
-### [[Sequence Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/sequenceDiagram]]
+### [[Sequence Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/sequence diagram]]
 This diagram describe the process and explain how the system and its components perform this process.
 
-### [[Persistence|https://github.com/navacohen90/Click-a-Table/wiki/persistenceDiagram]]
+### [[Persistence|https://github.com/navacohen90/Click-a-Table/wiki/DB scheme diagram]]
 Deployment Diagram - this diagram describe the hardware with software components in the system and the interface between them.
 
 ### Non-functional Requirements
