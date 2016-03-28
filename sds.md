@@ -34,6 +34,7 @@ This document contain 4 diagrams:
 ### [[Deployment Diagrams]|./Diagrams#CRC-Cards-&-Class-Diagrams]
 This diagram describe the hardware with software components in the system and the interface between them.
 
+### [[CRC Cards & Class Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/Diagrams]
 ### [[CRC Cards & Class Diagrams|./Diagrams#CRC-Cards-&-Class-Diagrams]]
 This department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
 
