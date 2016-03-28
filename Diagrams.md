@@ -3,7 +3,7 @@
 
 ### CRC Cards & Class Diagrams
 ![CARDS](https://github.com/navacohen90/Click-a-Table/blob/master/CRC cards.png)
-![CLASS](https://github.com/navacohen90/Click-a-Table/blob/master/class Diagrams.png)
+![CLASS](https://github.com/navacohen90/Click-a-Table/blob/master/class Diagram.png)
 
 ### Sequence Diagram
 ![SEQUENCE](https://github.com/navacohen90/Click-a-Table/blob/master/sequence-diagram.png)
