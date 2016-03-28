@@ -31,7 +31,7 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 ## UML Modeling
 This document contain 4 diagrams:
 
-### [[Deployment Diagrams]|https://github.com/navacohen90/Click-a-Table/wiki/deployment diagram]]
+### [[Deployment Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/deployment diagram]]
 This diagram describe the hardware with software components in the system and the interface between them.
 
 ### [[CRC Cards & Class Diagrams|https://github.com/navacohen90/Click-a-Table/wiki/crc and class diagrams]]
@@ -41,8 +41,17 @@ This department diagram describes the structure of the system by showing its dep
 This diagram describe the process and explain how the system and its components perform this process.
 
 ### [[Persistence|https://github.com/navacohen90/Click-a-Table/wiki/DB scheme diagram]]
-Deployment Diagram - this diagram describe the hardware with software components in the system and the interface between them.
+The data will be saved in the Data store. The tables and the relationship are describe in the diagram
 
 ### Non-functional Requirements
+|**Requirement**  |**Description**               |     
+| ----- | ------------ |
+|Accessibility	| Easy and simple to use design for a better user experience.|
+|Backup	|Ensure our database safety in case of a data loss event.|
+|Compatibility	|Supporting as many browsers from different platforms.|
+|Documentation	|Reasonable documentation with functional specifications.|
+|Extensibility	|Adding features and customizations according to user's feedback.|
+|Price	|Free of charge, anyone can use it.|
+|Privacy	|Not allowing access to other user's list to respect their privacy.|
 
 ### Initial Test Plan
