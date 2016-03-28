@@ -1,8 +1,12 @@
 ### Deployment Diagrams
-![Application](http://upng.co.il/uploads/dfcd1ed4efce36d7458199651b2c633d.png)
+![DEPLOYMENT](https://github.com/navacohen90/Click-a-Table/blob/master/deployment-diagram.png)
 
 ### CRC Cards & Class Diagrams
+![CARDS](https://github.com/navacohen90/Click-a-Table/blob/master/CRC cards.png)
+![CLASS](https://github.com/navacohen90/Click-a-Table/blob/master/class Diagrams.png)
 
 ### Sequence Diagram
+![SEQUENCE](https://github.com/navacohen90/Click-a-Table/blob/master/sequence-diagram.png)
 
 ### Persistence
+![DB](https://github.com/navacohen90/Click-a-Table/blob/master/DB-scheme.png)
