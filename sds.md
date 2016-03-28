@@ -22,30 +22,27 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 |8|Call a waiter	| User can call a waiter for any request. |Low|
 |9|Request a billing	| User can call waiter to pay his order |Low|
 
+#Related Documentation
+- [Risk Management](./inception#risk-management)
+- [user manual](./User-Manual)
+- [SDS Review Summary](../../wiki/sds)
+
+
 ## UML Modeling
 This document contain 4 diagrams:
 
-Deployment Diagram - this diagram describe the hardware with software components in the system and the interface between them.
-
-CRC Cards & Class/Object Diagrams -
-this department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
-
-Sequence Diagrams - this diagram describe the process and explain how the system and its components perform this process.
-
-
 ### Deployment Diagrams
+This diagram describe the hardware with software components in the system and the interface between them.
 
 ### CRC Cards & Class Diagrams
+This department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
 
 ### Behaviour : Sequence and/or State Diagrams
+This diagram describe the process and explain how the system and its components perform this process.
 
-### Persistence
+## Persistence
+Deployment Diagram - this diagram describe the hardware with software components in the system and the interface between them.
 
 ### Non-functional Requirements
 
 ### Initial Test Plan
-
-## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
