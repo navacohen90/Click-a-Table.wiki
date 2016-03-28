@@ -24,7 +24,7 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 
 #Related Documentation
 - [Risk Management](./inception#risk-management)
-- [user manual](./User-Manual)
+- [user manual](./user-manual)
 - [SDS Review Summary](../../wiki/sds)
 
 
