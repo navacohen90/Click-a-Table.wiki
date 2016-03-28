@@ -31,7 +31,7 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 ## UML Modeling
 This document contain 4 diagrams:
 
-### Deployment Diagrams
+### [[Deployment Diagrams]|./Diagrams#CRC-Cards-&-Class-Diagrams]
 This diagram describe the hardware with software components in the system and the interface between them.
 
 ### [[CRC Cards & Class Diagrams|./Diagrams#CRC-Cards-&-Class-Diagrams]]
