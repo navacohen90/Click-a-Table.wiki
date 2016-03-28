@@ -45,15 +45,16 @@ Note: we need to reorganize the initial planning by scrum methodology
 
 ### Risk Management
 
-|   | Risk | Severity |     Response     |
-|---|------|----------|------------------|
-| 1 | incorrect division <br/> between the developers | Medium | To perform an intelligent division.<br/>(will be the scrum master according <br/>to the scrum methodology) |
-| 2 | Security payment through the app | High | the payment will be made <br/>directly with the waiter |
-| 3 | Outdated information of a list of <br/> restaurants, menus and prices | Medium | Frequently updating the list of <br/> restaurants, menus and prices |
-| 4 | Dynamic and frequently changes in uses tables. | Medium | Get this data by resturant service |
-| 5 | Too much capacity – The project may be completed after the required time | Medium | Minimized the mandatory capacity. <br/> The features rated as <br/> mandatory / nice to have |
-## Development
+|   | Risk | Level of effect| Probability| Avoidance steps|Alternative plan|
+|---|------|----------|------------------|----------|------------------|
+| 1 | incorrect division <br/> between the developers | Medium | High| perform an intelligent division.<br/>(will be the scrum master according <br/>to the scrum methodology) ||
+| 2 | Security payment through the app | High | High| the payment will be made <br/>directly with the waiter ||
+| 3 | Outdated information of a list of <br/> restaurants, menus and prices |High| Medium | Frequently updating the list of <br/> restaurants, menus and prices ||
+| 4 | Dynamic and frequently changes in uses tables. | High| High| Get this data by resturant service ||
+| 5 | Lack of time for completing development | Medium | High| Minimized the mandatory capacity. <br/> The features rated as <br/> mandatory / nice to have | Splitting the work within the group depending on their knowledge|
+| 6 | Unstable Web Service	|Low|	Low|	Test our software and take good care of exceptions handling|	|
 
+## Development
 Using css, html ,javascript for client side
 Using ASP.Net with MVC technology for server side
 Converting to ios / android.
