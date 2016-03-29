@@ -25,7 +25,7 @@ This document purpose is to design the implementation of "Click-A-Table" in term
 #Related Documentation
 - [Risk Management](./inception#risk-management)
 - [user manual](./user-manual)
-- [SDS Review Summary](../../wiki/sds)
+- [SRS Review Summary](./SRS-Review-Summary)
 
 
 ## UML Modeling
