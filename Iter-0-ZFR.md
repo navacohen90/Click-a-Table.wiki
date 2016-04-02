@@ -24,10 +24,11 @@
 - [Developer guide] (https://github.com/navacohen90/Click-a-Table/blob/master/README.md)
 
 ####Next iter - MVP
-- [iter1- MVP] (https://github.com/navacohen90/Click-a-Table/milestones/Ite1-MVP)
+- [iter1-MVP - wiki] (https://github.com/navacohen90/Click-a-Table/wiki/Ite1-MVP)
+- [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/milestones/Ite1-MVP)
 
 ####Prototype
-- [wikiCook prototype version] ()
+- [Click a Table prototype version] ()
 
 ####Task planning for next round
 In the next round we will complete those following tasks:
