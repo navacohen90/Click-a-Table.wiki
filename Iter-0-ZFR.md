@@ -1,9 +1,14 @@
 ## Goal
 * Planning steps for implementation:
 
-* Set up a task list with priority and time execution.
+* Set up a backlog with priority and time execution, sort user stories list by customer needs and divided into rounds.
 
-* First milestone setting: Tasks for the main scenario for the realization of the product, and division of labor among group members.
+* Completion of familiarity with the necessary development tools, including:
+  1. Display Prototype
+  2. Getting use version control system
+  3. Preliminary documentation
+
+* First milestone setting: Tasks for the main scenarios of the product.
 
 ##Product Backlog
  [issues] (https://github.com/navacohen90/Click-a-Table/issues)
@@ -33,4 +38,3 @@ In the next round we will complete those following tasks:
 |    1     |Menu view | continue the menu view|
 |    2     |Courses list view|  |
 |    3     |Course order|  | 
-
