@@ -25,7 +25,7 @@
 
 ####Next iter - MVP
 - [iter1-MVP - wiki] (https://github.com/navacohen90/Click-a-Table/wiki/Iter-1---MVP)
-- [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/milestones/Ite1-MVP)
+- [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iter+1+-+MVP%22)
 
 ####Prototype
 - [Click a Table prototype version] ()
