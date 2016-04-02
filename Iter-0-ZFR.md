@@ -24,7 +24,7 @@
 - [Developer guide] (https://github.com/navacohen90/Click-a-Table/blob/master/README.md)
 
 ####Next iter - MVP
-- [iter1-MVP - wiki] (https://github.com/navacohen90/Click-a-Table/wiki/Ite1-MVP)
+- [iter1-MVP - wiki] (https://github.com/navacohen90/Click-a-Table/wiki/Iter-1---MVP)
 - [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/milestones/Ite1-MVP)
 
 ####Prototype
