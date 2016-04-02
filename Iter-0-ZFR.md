@@ -12,7 +12,7 @@
 [huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
 
 ##Version Control
-soon.
+[Github reprository] (https://github.com/navacohen90/Click-a-Table)
 
 ##User Manual && Developer guide
 - [User Manual] (https://github.com/navacohen90/Click-a-Table/wiki/User-Manual) 
