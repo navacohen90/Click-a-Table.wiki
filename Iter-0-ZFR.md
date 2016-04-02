@@ -6,9 +6,9 @@
 * First milestone setting: Tasks for the main scenario for the realization of the product, and division of labor among group members.
 
 ##Product Backlog
- (https://github.com/navacohen90/Click-a-Table/issues)
+ [issues] (https://github.com/navacohen90/Click-a-Table/issues)
 
-##task list
+##Task Board
 [huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
 
 ##Version Control
@@ -16,7 +16,7 @@
 
 ##User Manual && Developer guide
 - [User Manual] (https://github.com/navacohen90/Click-a-Table/wiki/User-Manual) 
-- [Developer guide] (https://github.com/navacohen90/Click-a-Table/wiki/Developer-guide)
+- [Developer guide] (https://github.com/navacohen90/Click-a-Table/blob/master/README.md)
 
 ####Next iter - MVP
 - [iter1- MVP] (https://github.com/navacohen90/Click-a-Table/milestones/Ite1-MVP)
