@@ -8,7 +8,7 @@ _Team Members:_
 | sara Hoter  | sarah.hoter@gmail.com |[sarah-hoter](https://github.com/sarah-hoter)   |
 | Nava Cohen  | navacohen90@gmail.com|[navacohen90](https://github.com/navacohen90)   |
 | Miri Yakobi  | miriyakobi@gmail.com|[miriyak](https://github.com/miriyak)   |
-| Chagit | chagit1234@gmail.com |[Chagit](https://github.com/Chagit)   |
+| Chagit | chagit1234@gmail.com |[ChagitY](https://github.com/Chagit)   |
 
 ## client:
 
