@@ -15,11 +15,11 @@ As part of our believe on personality privacy, user can't order and view order w
 ### After login to the user can enjoy the following options:
 
 *order a seat  in any restaurant in the list. 
-* choose a meal.
-*call to service in the restaurant
-*order a drink in a simple way.
-*view bills
-*view all the orders he has done.
+* choose a meal.</br>
+*call to service in the restaurant.</br>
+*order a drink in a simple way.</br>
+*view bills.</br>
+*view all the orders he has done..</br>
 
 ### report a bug
 You can use the option "contact us" and send us the problem, you just need to set the title ( to "report bug".
