@@ -7,7 +7,7 @@ The primary artifact in Scrum development is, of course, the product itself. The
 
 Within agile development, Scrum teams are supported by two specific roles:
 
-![SCRUM Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/scrum.png)
+![SCRUM Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/documents/diagrams/scrum.png)
 
 **The first is a ScrumMaster**, who can be thought of as a coach for the team, helping team members use the Scrum process to perform at the highest level.
 
@@ -88,5 +88,5 @@ _**Readability Convention**_
 
 ### Initial Architecture
 
-![Architacture Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/architacture.jpg)
+![Architacture Diagram](https://github.com/navacohen90/Click-a-Table/blob/master/documents/diagrams/architacture.jpg)
 
