@@ -1,18 +1,26 @@
 
-###Log in
-in this page the user can login to the application. user can use the other pages without login but not to order and to view order. Also call a waiter is only for logged in user.
+<h1>User Manual</h1>
 
-###Select restaurant
-in this page the user can select a restaurant from drop down list. Only registered restaurant will be displayed here.
+##About CilckATable
+CilckATable is an application aimed at improving the quality of service and enjoyment in any given Restaurant.
 
-###Restaurant menu
-in this page the user will see the menu of the selected restaurant and can drill down to sub menu. This page will be displayed only after selecting the restaurant.
 
-###Order course/s
-this page will be available only to logged in user. In this page the user can order specific course and specify the count.
+## How To Use CilckATable
 
-###View order
-this page will be available only to logged in user. in this page the user can see all the courses of his current order and see the total price.
+### Install
+CilckATable will be an application you can install  in smart phone. All you need is to download the app from app store.
+### login 
+As part of our believe on personality privacy, user can't order and view order without login. Also call a waiter is only for logged in user.
 
-###Call a waiter
-this icon will be available only to registered user. it includes call a waiter for any request and also call a waiter to payment.
+### After login to the user can enjoy the following options:
+
+*order a seat  in any restaurant in the list. 
+* choose a meal.
+*call to service in the restaurant
+*order a drink in a simple way.
+*view bills
+*view all the orders he has done.
+
+### report a bug
+You can use the option "contact us" and send us the problem, you just need to set the title ( to "report bug".
+Add a new issue with "bug" type to our repository [new https://github.com/navacohen90/Click-a-Table/issues/new)
