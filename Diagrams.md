@@ -1,5 +1,5 @@
 ### Deployment Diagrams
-![DEPLOYMENT](https://github.com/navacohen90/Click-a-Table/blob/master/documents/diagrams/deployment-diagram.jpg)
+![DEPLOYMENT](https://github.com/navacohen90/Click-a-Table/blob/master/documents/diagrams/Deployment-Diagram.jpg)
 
 ### CRC Cards & Class Diagrams
 ![CARDS](https://github.com/navacohen90/Click-a-Table/blob/master/documents/diagrams/CRC cards.png)
