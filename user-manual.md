@@ -17,7 +17,7 @@ As part of our believe on personality privacy, user can't order and view order w
 <br>
 *order a seat  in any restaurant in the list. 
 
-* choose a meal
+*choose a meal
 
 *call to service in the restaurant
 
