@@ -16,10 +16,15 @@ As part of our believe on personality privacy, user can't order and view order w
 <br>
 <br>
 *order a seat  in any restaurant in the list. 
+
 * choose a meal
+
 *call to service in the restaurant
+
 *order a drink in a simple way
+
 *view bills.</br>
+
 *view all the orders he has done.
 
 ### report a bug
