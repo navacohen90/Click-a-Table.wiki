@@ -20,11 +20,11 @@
 [Github reprository] (https://github.com/navacohen90/Click-a-Table)
 
 ##User Manual && Developer guide
-- [User Manual] (../../wiki/User-Manual) 
-- [Developer guide] (../../wiki/Developer-Guide)
+- [User Manual] (./user-manual) 
+- [Developer guide] (./Developer-Guide)
 
 ####Next iter - MVP
-- [iter1-MVP - wiki] (../..//wiki/Iter-1---MVP)
+- [iter1-MVP - wiki] (./Iter-1---MVP)
 - [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iter+1+-+MVP%22)
 
 ####Prototype
