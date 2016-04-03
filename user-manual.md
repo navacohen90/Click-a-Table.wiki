@@ -13,13 +13,14 @@ CilckATable will be an application you can install  in smart phone. All you need
 As part of our believe on personality privacy, user can't order and view order without login. Also call a waiter is only for logged in user.
 
 ### After login to the user can enjoy the following options:
-
+<br>
+<br>
 *order a seat  in any restaurant in the list. 
-* choose a meal.</br>
-*call to service in the restaurant.</br>
-*order a drink in a simple way.</br>
+* choose a meal
+*call to service in the restaurant
+*order a drink in a simple way
 *view bills.</br>
-*view all the orders he has done..</br>
+*view all the orders he has done.
 
 ### report a bug
 You can use the option "contact us" and send us the problem, you just need to set the title ( to "report bug".
