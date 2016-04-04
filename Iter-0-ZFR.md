@@ -28,7 +28,8 @@
 - [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iter+1+-+MVP%22)
 
 ####Prototype
-- [Click a Table prototype version] ()
+- [Click a Table prototype version] (https://github.com/navacohen90/Click-a-Table/blob/master/documents/clickatable_prototype.pptx)
+- [Click a Table live application] (http://click-a-table.azurewebsites.net/)
 
 ####Task planning for next round
 In the next round we will complete those following tasks:
