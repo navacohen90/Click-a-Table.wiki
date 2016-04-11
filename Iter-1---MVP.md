@@ -6,7 +6,7 @@ The main goal in this iteration is to develop the main screens of our product:
 <br>On Click each type course there is a list with illustrative images in which the user can choose. 
 <br>By clicking on the desired course , A screen opens with details price course. 
 <br>When the user orders the course is joining the list of courses ordered and the detail button on the main screen is the screen order course.
--<u>Course order
+- <u>Course order
 <br> Product detail display screen and the amount of the payment ordered.
 
 ## Team
