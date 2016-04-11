@@ -10,10 +10,10 @@ The main goal in this iteration is to develop the main screens of our product:
 <br> Product detail display screen and the amount of the payment ordered.
 
 ## Team
-Chagit Y
-Sara H
-Miri Y
-Yafit H
+Chagit Y<br>
+Sara H<br>
+Miri Y<br>
+Yafit H<br>
 Nava C
 
 #### Scrum master:
