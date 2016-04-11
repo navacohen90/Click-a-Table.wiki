@@ -27,4 +27,4 @@ Miri Y
 [huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
 
 ### huboard before iteration
-![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter_1.png)
+![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter0.jpg)
