@@ -28,8 +28,8 @@
 - [iter1-MVP - issues] (https://github.com/navacohen90/Click-a-Table/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iter+1+-+MVP%22)
 
 ####Prototype
-- [Click a Table prototype version] (https://github.com/navacohen90/Click-a-Table/blob/master/documents/clickatable_prototype.pptx)
-- [Click a Table live application] (http://click-a-table.azurewebsites.net/)
+Status: Now we have basic screens architecture, navbar, and initial design.
+- [Click a Table prototype version] (http://click-a-table.azurewebsites.net/)
 
 ####Task planning for next round
 In the next round we will complete those following tasks:
@@ -37,6 +37,6 @@ In the next round we will complete those following tasks:
 
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |Menu view | continue the menu view|
-|    2     |Courses list view|  |
-|    3     |Course order|  | 
+|    1     |Menu view | continue the menu view |
+|    2     |Courses types view| build the courses type view recursively | 
+|    3     |Course order| create the order record | 
