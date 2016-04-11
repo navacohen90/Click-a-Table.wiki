@@ -2,8 +2,11 @@
 
 ## Iteration Goal
 The main goal in this iteration is to develop the main screens of our product:
- - Menu - course items
+ - Menu - course items 
+To enter the menu, register or connect with name through the first screen Login
+And then there is the option to choose the desired menu.
  - Course order
+Product detail display screen and the amount of the payment ordered.
 
 ## Team
 Chagit Y
