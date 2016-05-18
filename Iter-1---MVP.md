@@ -39,6 +39,9 @@ Miri Y
 ### huboard after iteration
 ![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter1.jpg)
 
+### course implementation
+On this iteration we build the system of our application. Including all MEAN stack layer.
+
 ### Accomplished Points:
 * Navigation between screens - points: 10 
 * Menu screen - points: 15
