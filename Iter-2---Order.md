@@ -1,12 +1,14 @@
 # iteration 2 Order
 
 ## Iteration Goal
-The main goal in this iteration is to develop the main pages:
+The main goal in this iteration is to complete the course details, develop login paages, and the order proccess, and the 
 
 ####Courses view
-* First screen: Top courses types (menu, desserts, drinks)
-* Second screen: Various courses types filtered by top course type (if exists)
-* Third screen: Courses list filtered by course type
+* complete the course details screen: Courses list filtered by course type (moved to Iter2)
+* develop login page - client, server and db
+* develop registration page - client, server and db
+* develop order page - client, server and db
+* develop order item page - client, server and db
 
 Each screen contains items list with illustrative images and short description.
 
@@ -34,4 +36,4 @@ Miri Y
 [huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
 
 ### huboard before iteration
-![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter1.jpg)
+
