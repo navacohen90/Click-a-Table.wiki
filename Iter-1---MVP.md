@@ -54,4 +54,4 @@ We also deploy it in azure and check that it works.
 * some of task were not done, seems that we put too many tasks for this iteration.
 
 ### Next Iteration:
-- [iter1-MVP - wiki] (./Iter-2---Order)
+- [iter2-Order and Login- wiki] (./Iter-2---Order)
