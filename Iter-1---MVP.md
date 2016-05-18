@@ -38,3 +38,20 @@ Miri Y
 
 ### huboard after iteration
 ![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter1.jpg)
+
+### Accomplished Points:
+* Navigation between screens - points: 10 
+* Menu screen - points: 15
+* DB - courses tables points: 5
+* Courses View for specific course type - points: 10
+
+### Tests:
+We tested our code manually. Depending on these tests ,we changed and amended the code.
+We also deploy it in azure and check that it works.
+
+### Iteration Conclusion:
+* Most of goals were achieved.
+* some of task were not done, seems that we put too many tasks for this iteration.
+
+### Next Iteration:
+Iteration 2
