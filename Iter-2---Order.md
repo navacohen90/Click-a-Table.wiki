@@ -1,1 +1,37 @@
-Iter 2 - Order
+# iteration 2 Order
+
+## Iteration Goal
+The main goal in this iteration is to develop the main pages:
+
+####Courses view
+* First screen: Top courses types (menu, desserts, drinks)
+* Second screen: Various courses types filtered by top course type (if exists)
+* Third screen: Courses list filtered by course type
+
+Each screen contains items list with illustrative images and short description.
+
+####Course order
+By clicking on a course, the user gets a detailed screen with information about the course and its price.
+<br/>
+If he chooses to order it, he can click on Order button and the course is added to his current open order (or such one is created).
+<br/>(The order preview will be developed in the next iteration)
+
+## Team
+Chagit Y<br>
+Sara H<br>
+Miri Y<br>
+Yafit H<br>
+Nava C
+
+#### Scrum master:
+Nava C
+
+#### Product Owner:
+Miri Y
+
+
+###Task Board
+[huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
+
+### huboard before iteration
+![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/huboard_iter1.jpg)
