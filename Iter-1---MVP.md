@@ -56,5 +56,8 @@ We also deploy it in azure and check that it works.
 * Most of goals were achieved.
 * some of task were not done, seems that we put too many tasks for this iteration.
 
+### Release v1.0
+[click-a-table-v1.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.1)
+
 ### Next Iteration:
 - [iter2-Order and Login- wiki] (./Iter-2---Order)
