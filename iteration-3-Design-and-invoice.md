@@ -1,14 +1,36 @@
 
 ## Iteration Goal
-The main goal in this iteration is to give unique design for navbar and footer.moreover, in this iteration we will implemante call to waiter and booking a basket of food
+The main goal in this iteration is to give unique design for navbar and footer.Moreover, in this iteration we will implement call to waiter and booking a basket of food
 
 ####all screen style view
-all screen has the same avbar and footer.
-* complete the nav bar design : give a special style yo navbar
+all screen has the same Navbar and footer.
+* complete the nav bar design : give a special style to navbar.
 * complete the footer design : add inforamtion needed.
-## new development
+<br/>
+#### new development
 * develop booking a basket of food - client, server and db
 * develop get bill - client, server and db
 * develop order page - client, server and db
 * develop order item page - client, server and db
+<br/>
+
+## Team
+Chagit Y<br>
+Sara H<br>
+Miri Y<br>
+Yafit H<br>
+Nava C
+
+#### Scrum master:
+Nava C
+
+#### Product Owner:
+Miri Y
+
+
+###Task Board
+[huboard] (https://huboard.com/navacohen90/Click-a-Table#/)
+
+### huboard before iteration
+
 
