@@ -7,7 +7,8 @@ all screen has the same Navbar and footer.
 * complete the nav bar design : give a special style to navbar.
 * complete the footer design : add inforamtion needed.
 <br/>
-#### new development
+
+## new development
 * develop booking a basket of food - client, server and db
 * develop get bill - client, server and db
 * develop order page - client, server and db
