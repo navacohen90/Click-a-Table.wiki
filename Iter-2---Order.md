@@ -38,3 +38,27 @@ Miri Y
 ### huboard before iteration
 ![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter2.JPG)
 
+### huboard after iteration
+![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter-2-finished.jpg)
+
+### Course Implementation
+On this iteration we use git options like use pull request.
+
+### Accomplished Points:
+* complete the course details screen: 15 points
+* develop login page: 10 points
+* develop registration page: 10 points
+* develop order item operation: 15 points
+
+### Tests:
+We tested our code manually. Depending on these tests ,we changed and amended the code.
+We tested on azure and checked that it works.
+
+### Iteration Conclusion:
+* Most of goals were achieved.
+* unit test in code were not implemented yet.
+
+### Release v2.0
+[click-a-table-v1.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.1)
+
+
