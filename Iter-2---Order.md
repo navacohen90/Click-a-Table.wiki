@@ -59,7 +59,7 @@ We tested on azure and checked that it works.
 * unit test in code were not implemented yet.
 
 ### Release v2.0
-[click-a-table-v1.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.1)
+[click-a-table-v2.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.2)
 
 ### Next Iteration:
 - [iter2-Order and Login- wiki] (./iter-3-Design-and-invoice)
