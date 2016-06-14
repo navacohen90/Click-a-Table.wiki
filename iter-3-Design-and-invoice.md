@@ -35,3 +35,31 @@ Miri Y
 ### huboard before iteration
 ![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter-3-before.jpg)
 
+### huboard after iteration
+![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter-3-after.jpg)
+
+### Course Implementation
+On this iteration we implemented main scenario of the application.
+<br>All team members collaborated programmatically using pull requests and emails.
+
+### Accomplished Points:
+* complete course order process: 15 points
+* develop session management: 15 points
+* develop call a waiter: 10 points
+* develop get invoice: 10 points
+* improve design and home page: 10 points
+* unit test infrastructure: 15 points
+
+### Tests:
+We made unit tests in client side for login operation and menu, course and course details view.
+<br>More tests will be made in the next iteration.
+
+### Iteration Conclusion:
+* All of the goals were achieved.
+* Design should be main priority of the next iteration.
+
+### Release v3.0
+[click-a-table-v3.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.3)
+
+### Next Iteration:
+- [iter 4 Manager, table and Design- wiki] (./iter-4-Manager-Table-and-Design)
