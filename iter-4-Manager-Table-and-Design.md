@@ -2,17 +2,22 @@
 ## Iteration Goal
 The main goal in this iteration is to finish application development by adding manager view, restaurant tables allocations and attractive data and design.
 
-####all screen style view
-all screen has the same Navbar and footer.
-* complete the nav bar design : give a special style to navbar.
-* complete the footer design : add inforamtion needed.
+#### Manager view
+* manager registers with a special credentials
+* manager can view all users orders with sort and filter options
+* manager can close orders by changing order status
+* manager can see all users calls to waiter and to get invoice
 <br/>
 
-## new development
-* develop booking a basket of food - client, server and db
-* develop get bill - client, server and db
-* develop order page - client, server and db
-* develop order item page - client, server and db
+#### Table allocation
+* when user login to the application he will get a table number from the free tables in the restaurant he enters
+* all users calls to waiter and to get an invoice will have the table no information
+* manager can free table when the user has gone
+<br/>
+
+#### Design
+* new courses will be added to the menu with attractive pictures
+* application will get improved with professional look
 <br/>
 
 ## Team
@@ -23,10 +28,10 @@ Yafit H<br>
 Nava C
 
 #### Scrum master:
-Nava C
+Sara H
 
 #### Product Owner:
-Miri Y
+Yafit H
 
 
 ###Task Board
