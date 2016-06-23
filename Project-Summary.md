@@ -62,4 +62,4 @@ The MEAN stack principles are simple to learn, very efficient and highly progres
 We are planing to continue developing this application as volunteers, and to add more future features. The code will stay open sourced :)
 
 ### Project Documents
-![presentation](https://github.com/navacohen90/Click-a-Table/blob/master/documents/ClickATableSummary.pptx)
+[presentation](https://github.com/navacohen90/Click-a-Table/blob/master/documents/ClickATableSummary.pptx)
