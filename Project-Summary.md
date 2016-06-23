@@ -1,22 +1,22 @@
-Project Summary
+### Project Summary
 This project is developed as part of the requirements for a "Software Engineering" course at the Software Engineering department at "Azrieli" - College of Engineering, Jerusalem, Israel.
 
 
-What has Developed in this project
+### What has Developed in this project
 
 Web Application that developed by the majority of the MEAN STACK principles and platforms.
 We developed an efficient managing application for the . The Application will be used as a platform to invite tables in restaurant and  
 
 
 
-Security
+### Security
 
 
 Our application is an absolute SPA (Single Page Application). User can't move between pages unless he use the application GUI.
 
-Project Conclusions
+### Project Conclusions
 
-Academic Conclusions
+### Academic Conclusions
 
 We had an experience with Version Control System using Github.
 We had an experience with project management and issues management.
@@ -27,7 +27,7 @@ Developing with MEAN stack principles:
 2) MongoDB - Non SQL database
 3) Angular - For client side 
 
-Team Conclusions
+### Team Conclusions
 
 The team worked together great with good chemistry which made the working environment very easy to work.
 The project was very interesting to work on and for a good cause which made the team work harder.
@@ -61,5 +61,5 @@ The Agile approach for handling with such a project was a success. We will prese
 The MEAN stack principles are simple to learn, very efficient and highly progressive. The usage of those principles and platforms has lead us to reach the highest quality we had demanded.
 We are planing to continue developing this application as volunteers, and to add more future features. The code will stay open sourced :)
 
-Project Documents
+### Project Documents
 
