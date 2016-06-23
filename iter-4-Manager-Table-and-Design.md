@@ -39,3 +39,30 @@ Yafit H
 
 ### huboard before iteration
 ![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter-4-before.jpg)
+
+### huboard after iteration
+![HUBOARD](https://github.com/navacohen90/Click-a-Table/blob/master/documents/huboard/iter-4-after.jpg)
+
+### Course Implementation
+On this iteration we implemented management page and table order and we put more efforts on design.
+<br>All team members collaborated programmatically using pull requests and emails.
+
+### Accomplished Points:
+* develop manager registers process: 15 points
+* develop manager page (server + client): 15 points
+* develop table order: 10 points
+* develop close order + table: 10 points
+* improve design: 10 points
+
+### Tests:
+We made manual tests.
+
+### Iteration Conclusion:
+* All of the goals were achieved.
+* The project completed and ready to use.
+
+### Release v4.0
+[click-a-table-v4.0](https://github.com/navacohen90/Click-a-Table/releases/tag/v0.4)
+
+### Project summary:
+- [Project summary] (./Project-Summary)
